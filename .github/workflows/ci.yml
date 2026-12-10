@@ -15,6 +15,9 @@ jobs:
             # environnement de travail
         runs-on: ubuntu:slim
         steps:
-                #exemple
+              #step 1
             - name: Example
               run: echo "My ci"
+              #step 2
+            - name: Show ip
+              run: ip a

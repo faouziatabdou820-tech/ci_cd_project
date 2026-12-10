@@ -10,9 +10,11 @@ on:
 
 #jobs
 jobs:
-    build:
+    # job build 
+    example_job:
+            # environnement de travail
         runs-on: ubuntu:slim
         steps:
-            #exemple
-           - name: Example
-           - run: echo "My ci"
+                #exemple
+            - name: Example
+              run: echo "My ci"

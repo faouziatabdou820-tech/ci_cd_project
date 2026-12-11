@@ -42,14 +42,16 @@ jobs:
         - name : construire l'image
           run: docker build -t faouziat/api:v1 .
 
-        - name: Pousser l'image sur dockerhub
-          run: docker push faouziat/api:v1
-
         - name: se connecter a docker hub
           uses: docker/login-action@4
           with:
+            
             username: ${{secrets.DOCKER_HUB_USERNAME}}
             password: ${{secrets.DOCKER_HUB_PASSWORD}}
+
+        - name: Pousser l'image sur dockerhub
+          run: docker push faouziat/api:v1
+
 
       
 
